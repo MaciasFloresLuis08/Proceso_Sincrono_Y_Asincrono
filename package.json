@@ -1,0 +1,23 @@
+{
+  "name": "si",
+  "version": "1.0.0",
+  "description": "este es mi nuevo proyecto",
+  "main": "si",
+  "scripts": {
+    "test": "no",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "no"
+  },
+  "keywords": [
+    "no"
+  ],
+  "author": "luis macias",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
